@@ -1,0 +1,31 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Datasets and Generated Media (prevent committing large images/labels)
+data/
+
+# Model Weights and Output reports
+outputs/
+
+# Virtual Environments
+venv/
+.venv/
+env/
+.env/
+
+# IDE / Project files
+.idea/
+.vscode/
+*.swp
+*.swo
