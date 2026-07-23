@@ -1,20 +1,20 @@
 # Core Deep Learning
-torch>=2.0.0
-torchvision>=0.15.0
+torch>=2.4.0
+torchvision>=0.19.0
 
-# Hugging Face Ecosystem
-transformers>=4.45.0
-accelerate>=0.26.0
-peft>=0.7.0
-bitsandbytes>=0.41.0
-datasets>=2.15.0
+# Hugging Face
+transformers>=4.53.0
+accelerate>=1.0.0
+peft>=0.15.0
+bitsandbytes>=0.45.0
+datasets>=3.0.0
 
-# Document & Image Processing
-pillow>=10.0.0
-numpy>=1.24.0
+# Images
+pillow>=10.4.0
+numpy>=1.26.0
 
-# Synthetic Data Generation
-faker>=19.0.0
+# Synthetic Data
+faker>=30.0.0
 
-# CLI and Utilities
-tqdm>=4.65.0
+# Utilities
+tqdm>=4.67.0
